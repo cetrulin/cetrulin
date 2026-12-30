@@ -1,6 +1,6 @@
 ### Andrés L. Suárez-Cetrulo
 
-**Data Science Architect, Senior Manager & Principal Investigator** at [CeADAR (Ireland's National Centre for Applied AI)](https://ceadar.ie/who-we-are/), University College Dublin.  
+**Data Science Architect & Principal Investigator** at [CeADAR (Ireland's National Centre for Applied AI)](https://ceadar.ie/who-we-are/), University College Dublin.  
 PhD in Computer Science & Technology (AI), Universidad Carlos III de Madrid.
 
 **Research website, portfolio, and bibliography:** [**https://cetrulin.github.io/**](https://cetrulin.github.io/)
